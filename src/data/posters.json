@@ -1,0 +1,128 @@
+[
+  {
+    "id": "p-001",
+    "src": "/posters/p-001.webp",
+    "thumb": "/posters/p-001-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-002",
+    "src": "/posters/p-002.webp",
+    "thumb": "/posters/p-002-thumb.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "id": "p-003",
+    "src": "/posters/p-003.webp",
+    "thumb": "/posters/p-003-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-004",
+    "src": "/posters/p-004.webp",
+    "thumb": "/posters/p-004-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-005",
+    "src": "/posters/p-005.webp",
+    "thumb": "/posters/p-005-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-006",
+    "src": "/posters/p-006.webp",
+    "thumb": "/posters/p-006-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-007",
+    "src": "/posters/p-007.webp",
+    "thumb": "/posters/p-007-thumb.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "id": "p-008",
+    "src": "/posters/p-008.webp",
+    "thumb": "/posters/p-008-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-009",
+    "src": "/posters/p-009.webp",
+    "thumb": "/posters/p-009-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-010",
+    "src": "/posters/p-010.webp",
+    "thumb": "/posters/p-010-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-011",
+    "src": "/posters/p-011.webp",
+    "thumb": "/posters/p-011-thumb.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "id": "p-012",
+    "src": "/posters/p-012.webp",
+    "thumb": "/posters/p-012-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-013",
+    "src": "/posters/p-013.webp",
+    "thumb": "/posters/p-013-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-014",
+    "src": "/posters/p-014.webp",
+    "thumb": "/posters/p-014-thumb.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  {
+    "id": "p-015",
+    "src": "/posters/p-015.webp",
+    "thumb": "/posters/p-015-thumb.webp",
+    "width": 768,
+    "height": 960
+  },
+  {
+    "id": "p-016",
+    "src": "/posters/p-016.webp",
+    "thumb": "/posters/p-016-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-017",
+    "src": "/posters/p-017.webp",
+    "thumb": "/posters/p-017-thumb.webp",
+    "width": 786,
+    "height": 960
+  },
+  {
+    "id": "p-018",
+    "src": "/posters/p-018.webp",
+    "thumb": "/posters/p-018-thumb.webp",
+    "width": 786,
+    "height": 960
+  }
+]

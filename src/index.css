@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-plum-950: #160710;
+  --color-plum-900: #1A0A14;
+  --color-plum-800: #2A0F1E;
+  --color-plum-700: #3A1529;
+  --color-magenta-600: #C8128A;
+  --color-magenta-500: #E0188F;
+  --color-blush-100: #F7EFF3;
+  --color-blush-200: #F6C6DC;
+}
+
+@layer base {
+  html {
+    background-color: #1A0A14;
+    color: #F7EFF3;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto; /* Lenis handles smooth scrolling */
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #1A0A14;
+    min-height: 100vh;
+  }
+
+  /* Custom cursor active only on fine pointer devices */
+  @media (pointer: fine) {
+    body.has-custom-cursor {
+      cursor: none;
+    }
+    body.has-custom-cursor a,
+    body.has-custom-cursor button,
+    body.has-custom-cursor input,
+    body.has-custom-cursor textarea {
+      cursor: none;
+    }
+  }
+}
+
+/* Signature deep aubergine vertical stripe texture + magenta edge glow */
+.plum-editorial-bg {
+  background-color: #1A0A14;
+  background-image:
+    radial-gradient(ellipse 60% 45% at 92% 8%, rgba(224, 24, 143, 0.22), transparent 65%),
+    radial-gradient(ellipse 55% 42% at 6% 45%, rgba(200, 18, 138, 0.16), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 88% 88%, rgba(224, 24, 143, 0.18), transparent 68%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 28px,
+      transparent 28px,
+      transparent 56px
+    ),
+    linear-gradient(180deg, #1A0A14 0%, #240D1B 42%, #1D0B16 74%, #1A0A14 100%);
+}
+
+/* Subtle dark bento card matching editorial reference */
+.plum-card {
+  background: linear-gradient(145deg, rgba(46, 17, 34, 0.78) 0%, rgba(28, 11, 21, 0.88) 100%);
+  border: 1px solid rgba(246, 198, 220, 0.14);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.55);
+}
+
+/* Contrast light blush-to-pale-pink bento card ("skills + tools." style) */
+.blush-card {
+  background: linear-gradient(135deg, #FBF6F8 0%, #F7EFF3 48%, #F8DAE8 100%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 30px 70px -28px rgba(0, 0, 0, 0.45);
+}
+
+/* Vertical ribbed sheen for dark hero/monogram panels */
+.ribbed-magenta {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(224, 24, 143, 0.07) 0px,
+      rgba(224, 24, 143, 0.07) 18px,
+      rgba(26, 10, 20, 0.04) 18px,
+      rgba(26, 10, 20, 0.04) 36px
+    ),
+    radial-gradient(circle at 75% 25%, rgba(224, 24, 143, 0.45), rgba(42, 15, 30, 0.92) 70%);
+}
+
+/* Wide-tracked uppercase mono label */
+.mono-label {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+/* Slow ambient collage drift inside Hero */
+@keyframes driftSlowUp {
+  0% { transform: translateY(0%); }
+  100% { transform: translateY(-50%); }
+}
+
+@keyframes driftSlowDown {
+  0% { transform: translateY(-50%); }
+  100% { transform: translateY(0%); }
+}
+
+.animate-drift-up {
+  animation: driftSlowUp 55s linear infinite;
+}
+
+.animate-drift-down {
+  animation: driftSlowDown 62s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drift-up,
+  .animate-drift-down {
+    animation: none !important;
+  }
+}
+
+/* Smooth focus rings for accessibility */
+:focus-visible {
+  outline: 2px solid #E0188F;
+  outline-offset: 3px;
+}
+
+/* Custom thin plum scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1A0A14;
+}
+::-webkit-scrollbar-thumb {
+  background: #4A1C35;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8128A;
+}
